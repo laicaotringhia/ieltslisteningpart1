@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IELTS Listening Mastery: Completion Lab</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap');
+        
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #f8fafc;
+        }
+        .tab-content { display: none; }
+        .tab-content.active { display: block; animation: fadeIn 0.4s ease-out; }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .glass-morphism {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .gradient-text {
+            background: linear-gradient(90deg, #3b82f6, #ef4444);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+
+    <div class="max-w-4xl mx-auto">
+        <header class="text-center mb-10">
+            <h1 class="text-4xl font-800 mb-2 gradient-text">IELTS LISTENING LAB</h1>
+            <p class="text-slate-500 italic">"Hack" dạng bài Completion cùng Sarah's Health Club</p>
+        </header>
+
+        <div class="flex flex-wrap justify-center gap-2 mb-8 bg-white p-2 rounded-2xl shadow-sm border border-slate-100">
+            <button onclick="openTab(event, 'strategy')" class="tab-btn active px-6 py-2 rounded-xl text-sm font-semibold transition-all bg-blue-500 text-white shadow-lg">
+                <i class="fa-solid fa-rocket mr-2"></i>Chiến thuật
+            </button>
+            <button onclick="openTab(event, 'analysis')" class="tab-btn px-6 py-2 rounded-xl text-sm font-semibold transition-all text-slate-600 hover:bg-slate-50">
+                <i class="fa-solid fa-magnifying-glass mr-2"></i>Phân tích bài tập
+            </button>
+            <button onclick="openTab(event, 'hacks')" class="tab-btn px-6 py-2 rounded-xl text-sm font-semibold transition-all text-slate-600 hover:bg-slate-50">
+                <i class="fa-solid fa-lightbulb mr-2"></i>Pro Tips
+            </button>
+        </div>
+
+        <div class="glass-morphism rounded-3xl p-6 md:p-10 shadow-xl border border-white">
+            
+            <div id="strategy" class="tab-content active">
+                <h2 class="text-2xl font-bold mb-6 text-slate-800 border-l-4 border-blue-500 pl-4">4 Bước "Clean" Bài Listening</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="p-4 rounded-2xl bg-blue-50 border border-blue-100">
+                        <span class="text-xs font-bold uppercase tracking-wider text-blue-500">Bước 1</span>
+                        <h3 class="font-bold text-slate-800 mt-1">Đọc kỹ Word Limit</h3>
+                        <p class="text-sm text-slate-600 mt-2">Đừng để mất điểm vì viết dư chữ. Ví dụ: <span class="font-semibold">"NO MORE THAN TWO WORDS AND/OR A NUMBER"</span>.</p>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-red-50 border border-red-100">
+                        <span class="text-xs font-bold uppercase tracking-wider text-red-500">Bước 2</span>
+                        <h3 class="font-bold text-slate-800 mt-1">Scan Heading & Keywords</h3>
+                        <p class="text-sm text-slate-600 mt-2">Dựa vào các tiêu đề như "Membership Form" để đoán bối cảnh hội thoại.</p>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
+                        <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Bước 3</span>
+                        <h3 class="font-bold text-slate-800 mt-1">Dự đoán (Prediction)</h3>
+                        <p class="text-sm text-slate-600 mt-2">Câu 1 là Surname, Câu 2 là Year, Câu 9 là Nghề nghiệp. Hãy chuẩn bị sẵn tâm lý cho loại từ đó.</p>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-green-50 border border-green-100">
+                        <span class="text-xs font-bold uppercase tracking-wider text-green-500">Bước 4</span>
+                        <h3 class="font-bold text-slate-800 mt-1">Note-taking & Check</h3>
+                        <p class="text-sm text-slate-600 mt-2">Nghe Connectors để biết thông tin đang di chuyển đến đâu trong form.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="analysis" class="tab-content">
+                <h2 class="text-2xl font-bold mb-6 text-slate-800 border-l-4 border-red-500 pl-4">Deep Dive vào Bài tập</h2>
+                
+                <div class="space-y-6">
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left text-sm border-collapse">
+                            <thead>
+                                <tr class="bg-slate-100">
+                                    <th class="p-3 rounded-tl-xl">Câu</th>
+                                    <th class="p-3">Dự đoán loại từ</th>
+                                    <th class="p-3 rounded-tr-xl">Lưu ý Bẫy (Distractors)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="border-b border-slate-100">
+                                    <td class="p-3 font-bold text-blue-600">1 (Last name)</td>
+                                    <td class="p-3">Danh từ riêng (Họ)</td>
+                                    <td class="p-3 text-slate-500">Thường sẽ được đánh vần. Cẩn thận chữ E/I, G/J, A/H.</td>
+                                </tr>
+                                <tr class="border-b border-slate-100">
+                                    <td class="p-3 font-bold text-blue-600">2 (Year)</td>
+                                    <td class="p-3">Con số (Năm sinh)</td>
+                                    <td class="p-3 text-slate-500">Coi chừng bẫy số: 13/30, 15/50 hoặc người nói nhầm năm.</td>
+                                </tr>
+                                <tr class="border-b border-slate-100">
+                                    <td class="p-3 font-bold text-blue-600">3 (Membership)</td>
+                                    <td class="p-3">Tính từ/Danh từ</td>
+                                    <td class="p-3 text-slate-500">Các loại: Annual, Monthly, Gold, Silver...</td>
+                                </tr>
+                                <tr class="border-b border-slate-100">
+                                    <td class="p-3 font-bold text-blue-600">7 (Injury)</td>
+                                    <td class="p-3">Danh từ (Bộ phận cơ thể)</td>
+                                    <td class="p-3 text-slate-500">Thường đi kèm các từ chỉ cơn đau: "sore", "pain", "broken".</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    
+                    <div class="p-5 rounded-2xl bg-yellow-50 border border-yellow-100">
+                        <h4 class="font-bold text-yellow-800 mb-2"><i class="fa-solid fa-link mr-2"></i>Connectors phổ biến</h4>
+                        <p class="text-sm text-yellow-700 leading-relaxed">
+                            Hãy chú ý các từ: <span class="bg-white px-1 rounded border border-yellow-200">"Moving on to..."</span> (Chuyển sang mục tiếp theo), <span class="bg-white px-1 rounded border border-yellow-200">"Besides..."</span> (Ngoài ra), <span class="bg-white px-1 rounded border border-yellow-200">"And one more thing..."</span> (Và một điều nữa).
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="hacks" class="tab-content">
+                <h2 class="text-2xl font-bold mb-6 text-slate-800 border-l-4 border-green-500 pl-4">Hacks để đạt Band 7.0+</h2>
+                <ul class="space-y-4">
+                    <li class="flex items-start gap-3">
+                        <div class="min-w-[24px] h-6 bg-green-500 text-white rounded-full flex items-center justify-center text-xs">1</div>
+                        <div>
+                            <p class="font-bold text-slate-800">Cẩn thận với "Self-correction"</p>
+                            <p class="text-sm text-slate-500">Người nói sẽ đưa ra đáp án rồi đột ngột sửa: "Actually, no, that was last year... it's 2026 now."</p>
+                        </div>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <div class="min-w-[24px] h-6 bg-green-500 text-white rounded-full flex items-center justify-center text-xs">2</div>
+                        <div>
+                            <p class="font-bold text-slate-800">Paraphrasing là chìa khóa</p>
+                            <p class="text-sm text-slate-500">Trong tờ đề ghi "Occupation", trong bài nghe họ sẽ hỏi "What do you do for a living?".</p>
+                        </div>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <div class="min-w-[24px] h-6 bg-green-500 text-white rounded-full flex items-center justify-center text-xs">3</div>
+                        <div>
+                            <p class="font-bold text-slate-800">Unit (Đơn vị)</p>
+                            <p class="text-sm text-slate-500">Nếu đề đã ghi sẵn ký hiệu £ (bảng Anh), bạn chỉ cần viết con số. Viết lại ký hiệu có thể bị coi là thừa.</p>
+                        </div>
+                    </li>
+                </ul>
+                <div class="mt-8 p-4 rounded-xl bg-slate-900 text-white text-center">
+                    <p class="text
